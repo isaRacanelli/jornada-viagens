@@ -12,37 +12,37 @@
   width: 100%;
 }
 
-.payments .image-gallery .image.bag {
+.payments .content-container .image-gallery .image.bag {
   background: url(..//img/gallery1-mobile.png) no-repeat;
   background-size: cover;
 }
 
-.payments .image-gallery .image.passport {
+.payments .content-container .image-gallery .image.passport {
   background: url(..//img/gallery2-mobile.png) no-repeat;
   background-size: cover;
 }
 
-.payments .image-gallery .image.people {
+.payments .content-container .image-gallery .image.people {
   background: url(..//img/gallery3-mobile.png) no-repeat;
   background-size: cover;
 }
 
-.payments .image-gallery .image.colspan-2 {
+.payments .content-container .image-gallery .image.colspan-2 {
   grid-column: span 2;
 }
 
 @media screen and (min-width: 768px) {
-  .payments .image-gallery .image.bag {
+  .payments .content-container .image-gallery .image.bag {
     background: url(..//img/gallery1-tablet.png) no-repeat;
     background-size: cover;
   }
 
-  .payments .image-gallery .image.passport {
+  .payments .content-container .image-gallery .image.passport {
     background: url(..//img/gallery2-tablet.png) no-repeat;
     background-size: cover;
   }
 
-  .payments .image-gallery .image.people {
+  .payments .content-container .image-gallery .image.people {
     background: url(..//img/gallery3-tablet.png) no-repeat;
     background-size: cover;
   }
